@@ -14,8 +14,8 @@
   header p{margin:0;color:var(--dim);font-size:.9rem}
   main{max-width:640px;margin:0 auto;padding:16px 12px 40px;display:grid;gap:14px}
   .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
-  .num{position:absolute;top:10px;left:12px;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#04101f;font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
-  .card h2{margin:0 30px 10px 0;font-size:1rem;font-weight:600}
+  .num{position:absolute;top:12px;left:12px;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#04101f;font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
+  .card h2{margin:0;padding:2px 0 10px 36px;font-size:1rem;font-weight:600;min-height:34px}
   video{display:block;width:100%;aspect-ratio:9/16;max-height:70vh;background:#000;border-radius:10px}
   .row{display:flex;align-items:center;gap:10px;margin-top:10px}
   .btn{flex:0 0 auto;display:inline-block;padding:10px 22px;border-radius:10px;background:var(--acc);color:#04101f;font-weight:700;text-decoration:none;font-size:.95rem}
@@ -34,7 +34,7 @@
     <article class="card">
       <div class="num">1</div>
       <h2>إزاي تعرف إن اللينك اللي جالك نصب؟</h2>
-      <video controls preload="none" playsinline src="2-nf32.mp4"></video>
+      <video controls preload="none" playsinline poster="14-nf32.jpg" src="2-nf32.mp4"></video>
       <div class="row">
         <a class="btn" href="2-nf32.mp4" download="nf32.mp4">نزّل</a>
         <span class="meta">1.8 ميجا</span>
@@ -43,7 +43,7 @@
     <article class="card">
       <div class="num">2</div>
       <h2>ليه باقة النت بتخلص بسرعة؟</h2>
-      <video controls preload="none" playsinline src="3-nf33.mp4"></video>
+      <video controls preload="none" playsinline poster="15-nf33.jpg" src="3-nf33.mp4"></video>
       <div class="row">
         <a class="btn" href="3-nf33.mp4" download="nf33.mp4">نزّل</a>
         <span class="meta">2.2 ميجا</span>
@@ -52,7 +52,7 @@
     <article class="card">
       <div class="num">3</div>
       <h2>هتبيع موبايلك؟ امسح بياناتك صح</h2>
-      <video controls preload="none" playsinline src="4-nf34.mp4"></video>
+      <video controls preload="none" playsinline poster="16-nf34.jpg" src="4-nf34.mp4"></video>
       <div class="row">
         <a class="btn" href="4-nf34.mp4" download="nf34.mp4">نزّل</a>
         <span class="meta">2.2 ميجا</span>
@@ -61,7 +61,7 @@
     <article class="card">
       <div class="num">4</div>
       <h2>إزاي تقلل الإعلانات المزعجة</h2>
-      <video controls preload="none" playsinline src="5-nf35.mp4"></video>
+      <video controls preload="none" playsinline poster="17-nf35.jpg" src="5-nf35.mp4"></video>
       <div class="row">
         <a class="btn" href="5-nf35.mp4" download="nf35.mp4">نزّل</a>
         <span class="meta">2.6 ميجا</span>
@@ -70,7 +70,7 @@
     <article class="card">
       <div class="num">5</div>
       <h2>إزاي تخلي بطارية اللابتوب تعيش</h2>
-      <video controls preload="none" playsinline src="6-nf36.mp4"></video>
+      <video controls preload="none" playsinline poster="18-nf36.jpg" src="6-nf36.mp4"></video>
       <div class="row">
         <a class="btn" href="6-nf36.mp4" download="nf36.mp4">نزّل</a>
         <span class="meta">2.0 ميجا</span>
@@ -79,7 +79,7 @@
     <article class="card">
       <div class="num">6</div>
       <h2>ليه شبكة الموبايل بتضعف جوه البيت</h2>
-      <video controls preload="none" playsinline src="7-nf37.mp4"></video>
+      <video controls preload="none" playsinline poster="19-nf37.jpg" src="7-nf37.mp4"></video>
       <div class="row">
         <a class="btn" href="7-nf37.mp4" download="nf37.mp4">نزّل</a>
         <span class="meta">3.3 ميجا</span>
@@ -88,7 +88,7 @@
     <article class="card">
       <div class="num">7</div>
       <h2>إزاي تحمي عينك من شاشة الموبايل</h2>
-      <video controls preload="none" playsinline src="8-nf38.mp4"></video>
+      <video controls preload="none" playsinline poster="20-nf38.jpg" src="8-nf38.mp4"></video>
       <div class="row">
         <a class="btn" href="8-nf38.mp4" download="nf38.mp4">نزّل</a>
         <span class="meta">2.1 ميجا</span>
@@ -97,7 +97,7 @@
     <article class="card">
       <div class="num">8</div>
       <h2>لو موبايلك اتسرق، اعمل إيه بالترتيب</h2>
-      <video controls preload="none" playsinline src="9-nf39.mp4"></video>
+      <video controls preload="none" playsinline poster="21-nf39.jpg" src="9-nf39.mp4"></video>
       <div class="row">
         <a class="btn" href="9-nf39.mp4" download="nf39.mp4">نزّل</a>
         <span class="meta">2.1 ميجا</span>
@@ -106,7 +106,7 @@
     <article class="card">
       <div class="num">9</div>
       <h2>إزاي تختار باور بانك آمن</h2>
-      <video controls preload="none" playsinline src="10-nf40.mp4"></video>
+      <video controls preload="none" playsinline poster="22-nf40.jpg" src="10-nf40.mp4"></video>
       <div class="row">
         <a class="btn" href="10-nf40.mp4" download="nf40.mp4">نزّل</a>
         <span class="meta">1.7 ميجا</span>
@@ -115,7 +115,7 @@
     <article class="card">
       <div class="num">10</div>
       <h2>ليه اللابتوب القديم بقى بطيء</h2>
-      <video controls preload="none" playsinline src="11-nf41.mp4"></video>
+      <video controls preload="none" playsinline poster="23-nf41.jpg" src="11-nf41.mp4"></video>
       <div class="row">
         <a class="btn" href="11-nf41.mp4" download="nf41.mp4">نزّل</a>
         <span class="meta">1.7 ميجا</span>
